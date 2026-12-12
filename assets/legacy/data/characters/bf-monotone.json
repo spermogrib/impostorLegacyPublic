@@ -1,4 +1,4 @@
-{
+			{
 	"animations": [
 		{
 			"loop": false,
@@ -68,7 +68,7 @@
 	"gameover_confirm_sound": null,
 	"healthicon": "bf",
 	"gameover_character": null,
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": false,
 	"healthbar_colour": -13520687,
 	"camera_position": [

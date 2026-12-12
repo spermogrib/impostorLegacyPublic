@@ -91,7 +91,7 @@
 	"healthicon": "chef",
 	"afterimages": true,
 	"gameover_character": null,
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": false,
 	"healthbar_colour": -3711406,
 	"camera_position": [

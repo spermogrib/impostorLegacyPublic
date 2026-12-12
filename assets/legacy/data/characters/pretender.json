@@ -148,7 +148,7 @@
 	"healthicon": "pretenderpink",
 	"afterimages": true,
 	"gameover_character": "pretender",
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": true,
 	"healthbar_colour": -1153844,
 	"camera_position": [

@@ -120,13 +120,15 @@
 	],
 	"dance_every": 2,
 	"gameover_intial_sound": null,
-	"flags": {},
+	"flags": {
+		"defeatRetro": "bfballer-retro"
+	},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": "Jorsawsee_End",
 	"healthicon": "bf",
 	"afterimages": true,
 	"gameover_character": "genericDeath-black",
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": true,
 	"healthbar_colour": -13520687,
 	"camera_position": [

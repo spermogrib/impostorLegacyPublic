@@ -212,6 +212,7 @@
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
 	"healthicon": "bf",
+	"vslice_sustains": true,
 	"gameover_character": "bf-fall-dead",
 	"flip_x": true,
 	"healthbar_colour": -13520687,

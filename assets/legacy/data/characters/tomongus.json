@@ -76,6 +76,7 @@
 	],
 	"healthicon": "tomongus-pixel",
 	"flip_x": false,
+	"vslice_sustains": true,
 	"healthbar_colors": [
 		255,
 		103,

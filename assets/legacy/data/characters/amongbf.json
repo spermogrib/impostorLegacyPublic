@@ -175,13 +175,13 @@
 	"gameover_confirm_sound": null,
 	"healthicon": "bfcrew",
 	"gameover_character": "amongbf-dead",
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": true,
     "flags": {
 		"variants":{
-			"weird": "amongbfweird",
-			"sheriff": "amongbfweirdsheriff"
-		}
+			"weird": "amongbfweird"
+		},
+		"defeatRetro": "amongbf-retro"
 	},
 	"healthbar_colour": -13520687,
 	"camera_position": [

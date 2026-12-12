@@ -2,13 +2,14 @@
 	"pausePortrait": "",
 	"animations": [
 		{
+			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
-			"loop": false,
-			"fps": 24,
 			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
 			"indices": [
 				0,
 				1,
@@ -24,280 +25,212 @@
 				11,
 				12,
 				13
-			],
-			"name": "idle"
+			]
 		},
 		{
-			"loop": false,
 			"offsets": [
 				0,
 				0
 			],
+			"loop": false,
+			"fps": 24,
 			"anim": "hey",
-			"fps": 24,
-			"name": "hey",
-			"indices": []
-		},
-		{
-			"loop": true,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "idle",
-			"fps": 24,
-			"name": "idle-loop",
-			"indices": [
-				14,
-				15,
-				16,
-				17,
-				18
-			],
-			"flipX": false
-		},
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"flipY": false,
-			"loop": true,
-			"fps": 24,
-			"anim": "idle-loop",
-			"flipX": false,
-			"indices": [
-				14,
-				15,
-				16,
-				17,
-				18
-			],
-			"name": "idle"
-		},
-		{
-			"loop": true,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singDOWN-loop",
-			"fps": 24,
-			"name": "down",
-			"indices": [
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10
-			],
-			"flipX": false
-		},
-		{
-			"loop": true,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singLEFT-loop",
-			"fps": 24,
-			"name": "left",
-			"indices": [
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10
-			],
-			"flipX": false
-		},
-		{
-			"loop": true,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singRIGHT-loop",
-			"fps": 24,
-			"name": "right",
-			"indices": [
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10
-			],
-			"flipX": false
-		},
-		{
-			"loop": true,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singUP-loop",
-			"fps": 24,
-			"name": "up",
-			"indices": [
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singLEFT",
-			"fps": 24,
-			"name": "left",
-			"indices": [
-				0,
-				1,
-				2,
-				3
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singRIGHT",
-			"fps": 24,
-			"name": "right",
-			"indices": [
-				0,
-				1,
-				2,
-				3
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singUP",
-			"fps": 24,
-			"name": "up",
-			"indices": [
-				0,
-				1,
-				2,
-				3
-			],
-			"flipX": false
-		},
-		{
-			"loop": false,
-			"flipY": false,
-			"offsets": [
-				0,
-				0
-			],
-			"anim": "singDOWN",
-			"fps": 24,
-			"name": "down",
-			"indices": [
-				0,
-				1,
-				2,
-				3
-			],
-			"flipX": false
-		},
-		{
-			"offsets": [
-				0,
-				0
-			],
-			"indices": [
-				4,
-				5,
-				6,
-				7,
-				8,
-				9,
-				10,
-				11,
-				12,
-				13,
-				14,
-				15,
-				16,
-				17,
-				18,
-				19,
-				20,
-				21,
-				22,
-				23,
-				24,
-				25,
-				26,
-				27,
-				28,
-				29,
-				30,
-				31,
-				32,
-				33,
-				34,
-				35,
-				36,
-				37,
-				38,
-				39,
-				40,
-				41,
-				42,
-				43,
-				44,
-				45,
-				46,
-				47,
-				48,
-				49,
-				50,
-				51,
-				52,
-				53,
-				54,
-				55,
-				56
-			],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
-			"anim": "hey-loop",
-			"loop": true,
+			"indices": [],
 			"name": "hey"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"flipX": false,
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18
+			],
+			"name": "idle-loop"
+		},
+		{
+			"loop": true,
+			"flipY": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-loop",
+			"fps": 24,
+			"name": "idle",
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18
+			],
+			"flipX": false
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "singDOWN-loop",
+			"flipX": false,
+			"indices": [
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10
+			],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT-loop",
+			"flipX": false,
+			"indices": [
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10
+			],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"flipX": false,
+			"indices": [
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10
+			],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP-loop",
+			"flipX": false,
+			"indices": [
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10
+			],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"flipY": false,
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"flipX": false,
+			"indices": [
+				0,
+				1,
+				2,
+				3
+			],
+			"name": "down"
 		}
 	],
 	"no_antialiasing": false,
@@ -314,7 +247,7 @@
 	"healthicon": "maroon",
 	"afterimages": true,
 	"gameover_character": null,
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": false,
 	"healthbar_colour": -11394257,
 	"camera_position": [

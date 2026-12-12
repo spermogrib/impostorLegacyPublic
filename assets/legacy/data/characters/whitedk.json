@@ -69,7 +69,7 @@
 	"gameover_confirm_sound": null,
 	"healthicon": "white",
 	"gameover_character": null,
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": false,
 	"healthbar_colour": -3026184,
 	"camera_position": [

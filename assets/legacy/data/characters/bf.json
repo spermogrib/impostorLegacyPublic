@@ -134,14 +134,7 @@
 			"fps": 24,
 			"anim": "scared",
 			"flipX": false,
-			"indices": [
-				0,
-				1,
-				2,
-				3,
-				4,
-				5
-			],
+			"indices": [],
 			"name": "Scared"
 		},
 		{
@@ -151,7 +144,7 @@
 				-2,
 				64
 			],
-			"anim": "scared-loop",
+			"anim": "idle-scared",
 			"fps": 24,
 			"name": "Scared",
 			"indices": [
@@ -175,7 +168,7 @@
 	"gameover_confirm_sound": null,
 	"healthicon": "bf",
 	"gameover_character": "bf-dead",
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": true,
 	"healthbar_colour": -13520687,
 	"camera_position": [
@@ -188,8 +181,7 @@
     "flags": {
         "variants": {
         	"falling": "bf-fall",
-			"dark": "bf-dark",
-			"windy": "bf-windy"
+			"dark": "bf-dark"
         }
     },
 	"_editor_isPlayer": true

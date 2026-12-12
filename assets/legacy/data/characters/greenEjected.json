@@ -1,56 +1,131 @@
 {
-    "pausePortrait": "greenp",
+	"pausePortrait": "greenp",
 	"animations": [
 		{
+			"loop": true,
+			"flipY": false,
 			"offsets": [
 				84,
 				186
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
 			"anim": "idle",
-			"loop": true,
-			"name": "anims/idle"
+			"fps": 24,
+			"name": "anims/idle",
+			"indices": [],
+			"flipX": false
 		},
 		{
+			"loop": false,
+			"flipY": false,
 			"offsets": [
 				250,
 				218
 			],
-			"indices": [],
-			"fps": 24,
-			"flipX": false,
-			"flipY": false,
 			"anim": "singLEFT",
+			"fps": 24,
+			"name": "anims/left",
+			"indices": [],
+			"flipX": false
+		},
+		{
 			"loop": false,
-			"name": "anims/left"
+			"flipY": false,
+			"offsets": [
+				9,
+				1
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "anims/down",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				-134,
+				153
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "anims/right",
+			"indices": [],
+			"flipX": false
+		},
+		{
+			"loop": false,
+			"flipY": false,
+			"offsets": [
+				44,
+				346
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "anims/up",
+			"indices": [],
+			"flipX": false
 		},
 		{
 			"offsets": [
 				9,
 				1
 			],
-			"indices": [],
+			"indices": [
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
 			"fps": 24,
 			"flipX": false,
 			"flipY": false,
-			"anim": "singDOWN",
-			"loop": false,
+			"anim": "singDOWN-loop",
+			"loop": true,
 			"name": "anims/down"
+		},
+		{
+			"offsets": [
+				250,
+				218
+			],
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"flipX": false,
+			"flipY": false,
+			"anim": "singLEFT-loop",
+			"loop": true,
+			"name": "anims/left"
 		},
 		{
 			"offsets": [
 				-134,
 				153
 			],
-			"indices": [],
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
 			"fps": 24,
 			"flipX": false,
 			"flipY": false,
-			"anim": "singRIGHT",
-			"loop": false,
+			"anim": "singRIGHT-loop",
+			"loop": true,
 			"name": "anims/right"
 		},
 		{
@@ -58,12 +133,20 @@
 				44,
 				346
 			],
-			"indices": [],
+			"indices": [
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
 			"fps": 24,
 			"flipX": false,
 			"flipY": false,
-			"anim": "singUP",
-			"loop": false,
+			"anim": "singUP-loop",
+			"loop": true,
 			"name": "anims/up"
 		}
 	],
@@ -75,11 +158,13 @@
 	],
 	"dance_every": 2,
 	"gameover_intial_sound": null,
+	"flags": {},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
 	"healthicon": "green-parasite",
+	"afterimages": true,
 	"gameover_character": null,
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": false,
 	"healthbar_colour": -16764139,
 	"camera_position": [

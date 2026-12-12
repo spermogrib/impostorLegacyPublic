@@ -189,14 +189,15 @@
 	"flags": {
 		"variants": {
 			"pixel": "bfsus-pixel"
-		}
+		},
+		"defeatRetro": "bfsusreal-retro"
 	},
 	"scalableOffsets": false,
 	"gameover_confirm_sound": null,
 	"healthicon": "bf",
 	"afterimages": true,
 	"gameover_character": "bf-dead",
-	"vslice_sustains": false,
+	"vslice_sustains": true,
 	"flip_x": true,
 	"healthbar_colour": -13520687,
 	"camera_position": [
